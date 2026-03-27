@@ -1,0 +1,62 @@
+name: spotify_frontend
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.2.2
+  form_field_validator: ^1.1.0
+  google_nav_bar: ^5.0.7
+  just_audio: ^0.10.5
+  readmore: ^3.0.0
+  image_picker: ^1.2.1
+  file_picker: ^10.3.10
+  flutter_intl_phone_field: ^0.0.7
+  get: ^4.7.2
+  http: ^1.4.0
+  shared_preferences: ^2.5.3
+  jwt_decoder: ^2.0.1
+  image_network: ^2.6.0
+  http_parser: ^4.0.2
+  mime: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+
+
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+    - assets/musics/
+  
+  fonts: 
+    - family: Poppins
+      fonts:
+      - asset: assets/fonts/Poppins-Light.ttf
+        weight: 300
+      - asset: assets/fonts/Poppins-Regular.ttf
+        weight: 400
+      - asset: assets/fonts/Poppins-Italic.ttf
+        style: italic
+      - asset: assets/fonts/Poppins-Medium.ttf
+        weight: 500
+      - asset: assets/fonts/Poppins-MediumItalic.ttf
+        weight: 500
+        style: italic
+      - asset: assets/fonts/Poppins-SemiBold.ttf
+        weight: 600
+      - asset: assets/fonts/Poppins-Bold.ttf
+        weight: 800
+
